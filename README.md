@@ -1,2 +1,2 @@
 # tryx-panorama-black-screen-fix
-Fix for the Tryx Panorama AIO black screen — display board stuck in Android recovery, KANALI shows no customization tab. Step-by-step for Windows and Linux, no adb experience needed.
+Recovering a Tryx Panorama (cm01) display board from dm-verity failure — black screen, KANALI not detecting. Windows + Linux guide using the official Tryx firmware.
